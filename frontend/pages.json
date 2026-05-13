@@ -1,0 +1,46 @@
+{
+	"pages": [
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarBackgroundColor": "#b6c0a8",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/main/index",
+			"style": {
+				"navigationBarBackgroundColor": "#b6c0a8",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/focus/index",
+			"style": {
+				"navigationBarBackgroundColor": "#b6c0a8",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/me/index",
+			"style": {
+				"navigationBarBackgroundColor": "#b6c0a8",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/pair/index",
+			"style": {
+				"navigationBarBackgroundColor": "#b6c0a8",
+				"navigationBarTextStyle": "black"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "",
+		"navigationBarBackgroundColor": "#b6c0a8",
+		"backgroundColor": "#f4f1e9"
+	},
+	"uniIdRouter": {}
+}
